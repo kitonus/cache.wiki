@@ -1,4 +1,4 @@
-Welcome to the cache wiki!
+Welcome to the wiki!
 
 This is distributed Spring Boot Cache based on Hazelcast and Caffeine.
 
